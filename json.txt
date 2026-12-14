@@ -1,0 +1,6 @@
+let reg = /e/
+let stroka = "textContent
+
+stroka.match(reg)
+
+reg.test(stroka)
